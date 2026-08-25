@@ -1,0 +1,84 @@
+{
+ "provenance": {
+  "host": "claude",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "torch": "1.12.1+cu102",
+  "device": "cpu",
+  "trained_at": "2026-08-04T15:56:48"
+ },
+ "setup": {
+  "students": 200,
+  "items": 100,
+  "skills": 12,
+  "batch": 64,
+  "latent_dim": 16,
+  "dtype": "float64",
+  "dropout": "disabled",
+  "expert_Q": "one-hot",
+  "method": "gradient w.r.t. the pre-mask per-skill vector m"
+ },
+ "libraries": {
+  "EduCDM": "1.0.1",
+  "inscd": "1.1.0",
+  "torch": "1.12.1+cu102"
+ },
+ "results": {
+  "NCDM (fixed binary Q)": {
+   "n_untagged": 704,
+   "n_tagged": 64,
+   "untagged_exact_zeros": 704,
+   "untagged_absmax": 0.0,
+   "tagged_absmax": 2.4669992054246856e-06,
+   "tagged_exact_zeros": 0,
+   "mask_applied_to": "input of prediction net (elementwise)",
+   "q_used": "expert binary"
+  },
+  "NCDM (relaxed trainable Q, ours)": {
+   "n_untagged": 704,
+   "n_tagged": 64,
+   "untagged_exact_zeros": 0,
+   "untagged_absmax": 2.7370333201429647e-07,
+   "tagged_absmax": 2.225589782883895e-06,
+   "tagged_exact_zeros": 0,
+   "mask_applied_to": "input of prediction net (elementwise)",
+   "q_used": "trained sigmoid logits"
+  },
+  "KaNCD": {
+   "n_untagged": 704,
+   "n_tagged": 64,
+   "untagged_exact_zeros": 704,
+   "untagged_absmax": 0.0,
+   "tagged_absmax": 0.17830195580955546,
+   "tagged_exact_zeros": 0,
+   "mask_applied_to": "input of prediction net (elementwise)",
+   "free_per_cell_difficulty": false
+  },
+  "KSCD": {
+   "n_untagged": 704,
+   "n_tagged": 64,
+   "untagged_exact_zeros": 704,
+   "untagged_absmax": 0.0,
+   "tagged_absmax": 0.3501973674316262,
+   "tagged_exact_zeros": 0,
+   "mask_applied_to": "output (q-weighted mean over skills)",
+   "free_per_cell_difficulty": false
+  },
+  "ORCDF (structural)": {
+   "wraps_interaction_function": true,
+   "selectable_interaction_functions": [
+    "NCD_IF",
+    "KANCD_IF",
+    "KSCD_IF",
+    "CDMFKC_IF",
+    "MIRT_IF",
+    "IRT_IF",
+    "DP_IF"
+   ],
+   "modifies_q_mask": false,
+   "contribution_layer": "input embeddings (response-aware graph convolution)",
+   "inherits_masking_from": "the wrapped interaction function",
+   "note": "ORCDF therefore does not evade Lemma 1; its AUC and MND gains are orthogonal to Q-matrix identifiability."
+  }
+ }
+}

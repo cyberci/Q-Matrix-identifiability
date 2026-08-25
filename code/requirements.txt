@@ -1,0 +1,19 @@
+# ASSISTments Affect Dashboard -- runtime dependencies
+# Install with:  pip install -r requirements.txt
+
+streamlit>=1.36,<2
+pandas>=2.1,<3
+pyarrow>=14
+plotly>=5.20
+numpy>=1.24
+matplotlib>=3.7          # pandas Styler.background_gradient (table cell heatmaps)
+jinja2>=3.1.2            # required by the pandas Styler (3.0.x is too old)
+
+# --- Cognitive diagnosis tabs (Student Abilities, Learned Q-Matrix) ---
+# Optional: the first four tabs run without these. On a machine without an
+# NVIDIA GPU install the CPU build first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=1.12
+EduCDM>=1.0.1
+scikit-learn>=1.1
+tqdm>=4.60

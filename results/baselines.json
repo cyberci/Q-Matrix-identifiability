@@ -1,0 +1,147 @@
+{
+ "provenance": {
+  "host": "claude",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "torch": "1.12.1+cu102",
+  "device": "cpu",
+  "trained_at": "2026-08-04T15:59:47"
+ },
+ "protocol": {
+  "steps": 1000,
+  "batch_size": 2048,
+  "lr": 0.002,
+  "split": "80/20 interaction-level, seed 20122013",
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "omitted": [
+   "ORCDF (end-to-end)"
+  ],
+  "omission_reason": "ORCDF wraps an existing interaction function and does not modify the Q mask (see masking_probe.py); an end-to-end run additionally needs its graph datahub and a GPU, so it is covered structurally rather than by training"
+ },
+ "runs": {
+  "KSCD_s1": {
+   "test_auc": 0.7462039738706554,
+   "test_acc": 0.7468099299224629,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 39.1,
+   "free_params_difficulty": 295008,
+   "latent_dim": 32,
+   "model": "KSCD",
+   "seed": 1
+  },
+  "KSCD_s2": {
+   "test_auc": 0.7466569833525949,
+   "test_acc": 0.7474016798525287,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 37.1,
+   "free_params_difficulty": 295008,
+   "latent_dim": 32,
+   "model": "KSCD",
+   "seed": 2
+  },
+  "KSCD_s3": {
+   "test_auc": 0.7466528444481307,
+   "test_acc": 0.7474734071167791,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 37.1,
+   "free_params_difficulty": 295008,
+   "latent_dim": 32,
+   "model": "KSCD",
+   "seed": 3
+  },
+  "KaNCD_s1": {
+   "test_auc": 0.749075723005513,
+   "test_acc": 0.7494961159686409,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 17.8,
+   "free_params_difficulty": 184380,
+   "dim": 20,
+   "model": "KaNCD",
+   "seed": 1
+  },
+  "KaNCD_s2": {
+   "test_auc": 0.7500418385962655,
+   "test_acc": 0.750385534045346,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 19.9,
+   "free_params_difficulty": 184380,
+   "dim": 20,
+   "model": "KaNCD",
+   "seed": 2
+  },
+  "KaNCD_s3": {
+   "test_auc": 0.7480862260260792,
+   "test_acc": 0.749090856925626,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 19.9,
+   "free_params_difficulty": 184380,
+   "dim": 20,
+   "model": "KaNCD",
+   "seed": 3
+  },
+  "relaxed_trainable_Q_s1": {
+   "test_auc": 0.7352662863878978,
+   "test_acc": 0.7402970943285252,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 21.5,
+   "model": "relaxed_trainable_Q",
+   "seed": 1
+  },
+  "relaxed_trainable_Q_s2": {
+   "test_auc": 0.7336196066534666,
+   "test_acc": 0.7375678719237969,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 24.4,
+   "model": "relaxed_trainable_Q",
+   "seed": 2
+  },
+  "relaxed_trainable_Q_s3": {
+   "test_auc": 0.7353852918242978,
+   "test_acc": 0.739909767101573,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 24.8,
+   "model": "relaxed_trainable_Q",
+   "seed": 3
+  },
+  "stock_binary_Q_s1": {
+   "test_auc": 0.716031123045931,
+   "test_acc": 0.7119899294920993,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 20.6,
+   "model": "stock_binary_Q",
+   "seed": 1
+  },
+  "stock_binary_Q_s2": {
+   "test_auc": 0.7150130454405598,
+   "test_acc": 0.7119899294920993,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 26.0,
+   "model": "stock_binary_Q",
+   "seed": 2
+  },
+  "stock_binary_Q_s3": {
+   "test_auc": 0.7161039433840588,
+   "test_acc": 0.7119899294920993,
+   "majority_acc": 0.7119899392127991,
+   "steps": 1000,
+   "seconds": 23.8,
+   "model": "stock_binary_Q",
+   "seed": 3
+  }
+ }
+}

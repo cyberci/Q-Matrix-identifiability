@@ -1,0 +1,43 @@
+{
+ "provenance": {
+  "host": "claude",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "torch": "1.12.1+cu102",
+  "device": "cpu",
+  "trained_at": "2026-08-04T15:16:00"
+ },
+ "setup": {
+  "students": 200,
+  "items": 100,
+  "skills": 12,
+  "batch": 256,
+  "dtype": "float64",
+  "dropout": "disabled (eval mode)",
+  "expert_Q": "one-hot"
+ },
+ "n_tagged_cells_touched": 89,
+ "n_untagged_cells_touched": 979,
+ "stock_fixed_binary_Q": {
+  "kdiff_untagged_exact_zeros": 979,
+  "kdiff_untagged_absmax": 0.0,
+  "kdiff_tagged_absmax": 3.2963972955994913e-07
+ },
+ "relaxed_trainable_Q": {
+  "kdiff_untagged_exact_zeros": 0,
+  "kdiff_untagged_absmax": 3.9259628749239125e-08,
+  "kdiff_tagged_absmax": 2.943478341161897e-07,
+  "qlogit_untagged_exact_zeros": 0,
+  "qlogit_untagged_absmax": 1.0796032479401818e-08,
+  "qlogit_untagged_absmin": 6.473142765563929e-19
+ },
+ "KaNCD_structural": {
+  "masking_term": "e_discrimination * (stat_emb - k_difficulty) * Q  (identical)",
+  "has_free_per_cell_difficulty": false,
+  "difficulty_is_derived_from": "exercise_emb (dim=20) x knowledge_emb",
+  "touched_items_with_nonzero_grad": 89,
+  "touched_items": 89,
+  "free_params_NCDM_EK": 1200,
+  "free_params_KaNCD_EplusK_d": 2240
+ }
+}

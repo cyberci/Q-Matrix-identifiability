@@ -1,0 +1,95 @@
+{
+ "provenance": {
+  "host": "claude",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "torch": "1.12.1+cu102",
+  "device": "cpu",
+  "trained_at": "2026-08-04T16:17:27"
+ },
+ "protocol": {
+  "epochs": 10,
+  "batch_size": 2048,
+  "split": "60/20/20 interaction-level, regenerated per seed",
+  "seeds": [
+   20122013,
+   1,
+   2,
+   3,
+   4
+  ],
+  "config": "NCDMConfig() defaults"
+ },
+ "runs": {
+  "seed1": {
+   "seed": 1,
+   "epochs": 10,
+   "seconds": 94.3,
+   "n_train": 836502,
+   "n_val": 278833,
+   "n_test": 278833,
+   "test_auc": 0.7222093871861088,
+   "test_acc": 0.7170026503319191,
+   "test_positive_rate": 0.7109309434890747,
+   "q_mean_tagged": 0.9460855722427368,
+   "q_mean_untagged": 0.4006921648979187,
+   "discovery_rate": 0.40358224413748073
+  },
+  "seed2": {
+   "seed": 2,
+   "epochs": 10,
+   "seconds": 96.3,
+   "n_train": 836502,
+   "n_val": 278833,
+   "n_test": 278833,
+   "test_auc": 0.7220644976886827,
+   "test_acc": 0.7191042667116159,
+   "test_positive_rate": 0.7115693092346191,
+   "q_mean_tagged": 0.9457912445068359,
+   "q_mean_untagged": 0.39451077580451965,
+   "discovery_rate": 0.39682378856278683
+  },
+  "seed20122013": {
+   "seed": 20122013,
+   "epochs": 10,
+   "seconds": 91.4,
+   "n_train": 836502,
+   "n_val": 278833,
+   "n_test": 278833,
+   "test_auc": 0.7203163246405189,
+   "test_acc": 0.7162244067237379,
+   "test_positive_rate": 0.71112459897995,
+   "q_mean_tagged": 0.9484467506408691,
+   "q_mean_untagged": 0.40954843163490295,
+   "discovery_rate": 0.4130088073821398
+  },
+  "seed3": {
+   "seed": 3,
+   "epochs": 10,
+   "seconds": 98.0,
+   "n_train": 836502,
+   "n_val": 278833,
+   "n_test": 278833,
+   "test_auc": 0.7223002624166937,
+   "test_acc": 0.7161957157151413,
+   "test_positive_rate": 0.7109201550483704,
+   "q_mean_tagged": 0.9490406513214111,
+   "q_mean_untagged": 0.406806617975235,
+   "discovery_rate": 0.4103181840356348
+  },
+  "seed4": {
+   "seed": 4,
+   "epochs": 10,
+   "seconds": 102.2,
+   "n_train": 836502,
+   "n_val": 278833,
+   "n_test": 278833,
+   "test_auc": 0.7231257436297264,
+   "test_acc": 0.7132154371971754,
+   "test_positive_rate": 0.7124515175819397,
+   "q_mean_tagged": 0.9457369446754456,
+   "q_mean_untagged": 0.3950014114379883,
+   "discovery_rate": 0.3977506839136749
+  }
+ }
+}
